@@ -325,6 +325,14 @@
 			"categories": ["partner"],
 			"logo": "https://autosend.com/favicon_32.png",
 			"website": "https://autosend.com/"
+		},
+		{
+			"id": "show-job-progress",
+			"provider": "Neon",
+			"title": "Show job progress with Realtime",
+			"description": "Run a long job in a function that writes its progress to Postgres. The app subscribes to the job's row with Neon Realtime and moves a progress bar as the job runs, without polling.",
+			"path": "show-job-progress/template.json",
+			"categories": ["first-party"]
 		}
 	]
 }
