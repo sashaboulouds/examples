@@ -325,6 +325,14 @@
 			"categories": ["partner"],
 			"logo": "https://autosend.com/favicon_32.png",
 			"website": "https://autosend.com/"
+		},
+		{
+			"id": "aggregate-daily-stats",
+			"provider": "Neon",
+			"title": "Roll up daily stats in Postgres",
+			"description": "On a schedule, roll the previous day's orders into a daily_stats table with an idempotent upsert, and serve date ranges from that table.",
+			"path": "aggregate-daily-stats/template.json",
+			"categories": ["first-party"]
 		}
 	]
 }
