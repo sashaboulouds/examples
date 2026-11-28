@@ -325,6 +325,14 @@
 			"categories": ["partner"],
 			"logo": "https://autosend.com/favicon_32.png",
 			"website": "https://autosend.com/"
+		},
+		{
+			"id": "delete-old-data",
+			"provider": "Neon",
+			"title": "Delete old rows on a schedule",
+			"description": "On a schedule, delete rows older than a retention period from the tables you list, in batches, and optionally archive each batch to Object Storage first.",
+			"path": "delete-old-data/template.json",
+			"categories": ["first-party"]
 		}
 	]
 }
