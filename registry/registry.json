@@ -325,6 +325,14 @@
 			"categories": ["partner"],
 			"logo": "https://autosend.com/favicon_32.png",
 			"website": "https://autosend.com/"
+		},
+		{
+			"id": "export-csv",
+			"provider": "Neon",
+			"title": "Export a user's rows as CSV",
+			"description": "Let a signed-in user download their own rows as CSV. Small exports come back directly, and large ones are written to Object Storage with a download link.",
+			"path": "export-csv/template.json",
+			"categories": ["first-party"]
 		}
 	]
 }
