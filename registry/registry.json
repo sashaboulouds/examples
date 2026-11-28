@@ -325,6 +325,14 @@
 			"categories": ["partner"],
 			"logo": "https://autosend.com/favicon_32.png",
 			"website": "https://autosend.com/"
+		},
+		{
+			"id": "show-live-notifications",
+			"provider": "Neon",
+			"title": "Show live notifications with Realtime",
+			"description": "Insert notifications in Postgres and push them to each signed-in user's open app with Neon Realtime. Marking one as read removes it from the live list without a refresh.",
+			"path": "show-live-notifications/template.json",
+			"categories": ["first-party"]
 		}
 	]
 }
